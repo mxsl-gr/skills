@@ -15,7 +15,7 @@
 ## 安装
 
 ```bash
-git clone <this-repo-url> ~/nvwa/agent-skills
+git clone git@github.com:mxsl-gr/skills.git ~/nvwa/agent-skills
 cd ~/nvwa/agent-skills
 ./install.sh --dry-run     # 先看会改哪些路径
 ./install.sh --force       # 备份冲突文件后建立链接/写入配置
