@@ -1,0 +1,12 @@
+{
+  "name": "phased-delivery",
+  "displayName": "Phased Delivery",
+  "version": "1.0.0",
+  "description": "大改动分阶段落地 —— 总计划 + 阶段详案(TODOs/AC/Gates) → 逐阶段硬隔离执行与本地门禁复核 → 回顾与债务归档。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "/phased-delivery plan 为当前需求生成总计划和分阶段详案并落盘",
+    "/phased-delivery run 继续执行未完成的分阶段计划并复核本地门禁",
+    "/phased-delivery 按项目生产顺序把这次跨模块改动拆成阶段计划并落地"
+  ]
+}
